@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.01.16:15",
+  "updated": "2026.12.01.17:15",
   "members": [
     {
       "name": "조영재",
@@ -29,12 +29,21 @@
       "rate": 119
     },
     {
+      "name": "박용우",
+      "goal": 70,
+      "done": 0,
+      "inProgress": 0,
+      "company": 0,
+      "order": 4,
+      "rate": 0
+    },
+    {
       "name": "이우람",
       "goal": 50,
       "done": 79,
       "inProgress": 6,
       "company": 0,
-      "order": 4,
+      "order": 5,
       "rate": 158
     },
     {
@@ -43,7 +52,7 @@
       "done": 82,
       "inProgress": 129,
       "company": 0,
-      "order": 5,
+      "order": 6,
       "rate": 164
     }
   ]
