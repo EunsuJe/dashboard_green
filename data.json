@@ -1,50 +1,50 @@
 {
-  "updated": "2027.01.01.08:15",
+  "updated": "2027.01.01.09:15",
   "members": [
     {
       "name": "조영재",
       "goal": 60,
-      "done": 41,
-      "inProgress": 60,
+      "done": 0,
+      "inProgress": 101,
       "company": 0,
       "order": 1,
-      "rate": 68
+      "rate": 0
     },
     {
       "name": "하성봉",
       "goal": 60,
-      "done": 28,
-      "inProgress": 30,
+      "done": 0,
+      "inProgress": 58,
       "company": 0,
       "order": 2,
-      "rate": 47
+      "rate": 0
     },
     {
       "name": "이교성",
       "goal": 70,
-      "done": 77,
-      "inProgress": 55,
+      "done": 0,
+      "inProgress": 132,
       "company": 0,
       "order": 3,
-      "rate": 110
+      "rate": 0
     },
     {
       "name": "이우람",
       "goal": 50,
-      "done": 76,
-      "inProgress": 6,
+      "done": 0,
+      "inProgress": 80,
       "company": 0,
       "order": 5,
-      "rate": 152
+      "rate": 0
     },
     {
       "name": "이동현",
       "goal": 50,
-      "done": 82,
-      "inProgress": 129,
+      "done": 0,
+      "inProgress": 209,
       "company": 0,
       "order": 6,
-      "rate": 164
+      "rate": 0
     }
   ]
 }
